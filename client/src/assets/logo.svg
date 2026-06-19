@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" role="img" aria-label="AGRI-AI logo">
+  <rect width="320" height="96" rx="18" fill="#0b3d2e"/>
+  <path d="M36 60c30 1 47-16 53-44-29 2-51 16-53 44Z" fill="#24a148"/>
+  <path d="M44 62c11-21 27-35 45-43" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M84 58h22m0 0v14m0-14 14-14" stroke="#dff8e8" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="122" cy="43" r="5" fill="#dff8e8"/>
+  <text x="142" y="58" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#fff">AGRI-AI</text>
+  <text x="143" y="78" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#dff8e8">Crop intelligence</text>
+</svg>
